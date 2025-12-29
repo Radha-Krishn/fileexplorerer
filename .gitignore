@@ -1,0 +1,22 @@
+cat > .gitignore <<'EOF'
+# Node & build
+node_modules/
+**/node_modules/
+dist/
+build/
+.vite
+
+# envs and local config
+.env
+*.env
+.vscode/
+.DS_Store
+
+# backend local DB
+backend/nodes.json
+backend/nodes.db
+
+# test results
+coverage/
+test-results/
+EOF

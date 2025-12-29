@@ -1,0 +1,10 @@
+body { font-family: system-ui, sans-serif; margin: 16px }
+.app { max-width: 900px }
+.file-tree { border: 1px solid #ddd; padding: 12px; border-radius: 6px }
+.node { margin-left: 12px }
+.node-row { display:flex; gap:8px; align-items:center }
+.node-row .name.folder { font-weight: 700 }
+.node-row .name.file { color: #333 }
+.children { margin-left: 20px; border-left: 1px dotted #eee; padding-left: 8px }
+.actions button { margin-left: 6px }
+.error { color: red }
